@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Animation Assignment</title>
+  <style>
+    
+    .circle {
+      width: 100px;
+      height: 100px;
+      background-color: crimson;
+      border-radius: 50%;
+      position: relative;
+      animation-name: bounce;
+      animation-duration: 1s;
+      animation-iteration-count: infinite;
+      animation-timing-function: ease-in-out;
+    }
+
+
+    @keyframes bounce {
+      0%   { top: 0; transform: scale(1); }
+      50%  { top: 150px; transform: scale(1.2); }
+      100% { top: 0; transform: scale(1); }
+    }
+
+    
+    .circle:hover {
+      animation-play-state: paused;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="circle"></div>
+
+</body>
+</html>

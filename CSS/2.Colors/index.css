@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.named {
+    color: red;
+}
+
+.hex {
+    background-color: #00ffcc;
+    color: white;
+    padding: 10px;
+}
+
+.rgb {
+    color: rgb(123, 45, 67);
+}
+
+.rgba {
+    color: rgba(255, 0, 0, 0.5);
+    padding: 10px;
+}
+
+
+.hsl{
+    color: hsl(120, 100%, 50%);
+}

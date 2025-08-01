@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Flexbox Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    
+    .navbar {
+      display: flex;
+      justify-content: space-around;
+      background-color: darkblue;
+      color: white;
+      padding: 15px;
+      flex-wrap: wrap;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 5px;
+    }
+
+    
+    .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .box {
+      flex: 1;
+      background-color: lightcoral;
+      padding: 20px;
+      text-align: center;
+      font-size: 2vw; 
+    }
+
+    
+    .responsive-img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 20px auto;
+    }
+
+    
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .box {
+        background-color: lightseagreen;
+        font-size: 16px;
+      }
+
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  
+  <div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+  </div>
+     
+    <img src="https://www.w3schools.com/w3images/lights.jpg" alt="Lights" class="responsive-img">
+
+  
+</body>
+</html>
